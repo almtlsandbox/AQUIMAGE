@@ -1,5 +1,7 @@
 # AquImage
 
+**Français** · [English](README.en.md)
+
 Correction automatique des photos et vidéos de plongée, pour usage personnel. Sans licence et sans connexion : tout tourne sur votre ordinateur.
 
 ![Huit photos de la mer Rouge : original et AquImage 1.9](docs/avant-apres.jpg)
@@ -434,7 +436,7 @@ Les tests tournent automatiquement sur GitHub (onglet **Actions**) à chaque env
 aquimage/
   core.py       moteur de correction (estimer petit, appliquer en grand)
   autotune.py   réglages automatiques par image et par vidéo
-  fileio.py     lecture et écriture (EXIF, ICC, 16 bits, chemins Unicode)
+  fileio.py     lecture et écriture (EXIF, ICC, 16 bits, chemins Unicode, RAW)
   video.py      vidéos (réglages par clip, découpe, stabilisation, recadrage, ffmpeg + son)
   batch.py      traitement par lot et rapport CSV
   series.py     cohérence des séries (photos prises à quelques secondes d'intervalle)
